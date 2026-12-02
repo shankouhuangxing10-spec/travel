@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅行・観光スポット一覧</title>
+
+    <!-- DataTablesのCSS -->
+    <link rel="stylesheet"
+          href="https://cdn.datatables.net/1.13.8/css/jquery.dataTables.min.css">
+
+    <!-- 自分で作成するCSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>旅行・観光スポット一覧</h1>
+            <p>全国の観光スポットを検索・管理できる一覧ページです。</p>
+        </header>
+
+        <section class="table-area">
+
+            <h2>観光スポット情報</h2>
+
+            <table id="spotTable" class="display">
+                <thead>
+                    <tr>
+                        <th>スポット名</th>
+                        <th>都道府県</th>
+                        <th>ジャンル</th>
+                        <th>評価（1～5）</th>
+                        <th>入場料金</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- JavaScriptからデータを表示 -->
+                </tbody>
+            </table>
+
+            <p class="note">
+                ※掲載されている観光スポット情報は、課題用に作成した架空のデータです。
+            </p>
+
+        </section>
+
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- DataTablesのJavaScript -->
+    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+
+    <!-- 自分で作成するJavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

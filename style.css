@@ -1,0 +1,107 @@
+
+/* ページ全体 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+}
+
+/* メインコンテナ */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* ヘッダー */
+header {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+header p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* 表のエリア */
+.table-area {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #2563eb;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* テーブル */
+#spotTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* 表の見出し */
+#spotTable thead th {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 14px 10px;
+}
+
+/* 表のデータ */
+#spotTable tbody td {
+    padding: 12px 10px;
+    text-align: center;
+}
+
+/* 偶数行の背景色 */
+#spotTable tbody tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* マウスを乗せたとき */
+#spotTable tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+/* 注意書き */
+.note {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .table-area {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    #spotTable {
+        font-size: 12px;
+    }
+}
